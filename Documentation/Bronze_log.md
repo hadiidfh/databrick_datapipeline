@@ -1,9 +1,9 @@
-#Bronze_log.md
-
-
-
-ka.bronze | [account] wrote `berka_data_pipeline`.`bronze_layer`.`bronze_account`: file=dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/ACCOUNT.csv, delimiter=';', columns=4, rows=4500, corrupt=0
-
+2026-12-02 00:53:48,219 | INFO | berka.bronze | Bronze run started, pipeline_run_id=f166a1a5-477c-49ec-aca7-38660640d420
+2026-12-02 00:53:57,634 | INFO | berka.bronze | Schema ready: berka_data_pipeline.bronze_layer
+2026-12-02 00:54:01,826 | INFO | berka.bronze | Volume /Volumes/berka_data_pipeline/bronze_layer/data_source contains 8 file(s): ACCOUNT.csv, CARD.csv, CLIENT.csv, DISP.csv, DISTRICT.csv, LOAN.csv, ORDER.csv, TRANS.csv
+2026-12-02 00:54:02,404 | INFO | berka.bronze | Ingestion timestamp for this run: 2026-12-02 00:54:02.056343
+2026-12-02 00:54:09,142 | INFO | berka.bronze | [account] read dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/ACCOUNT.csv: delimiter=';', columns=4, rows=4500
+2026-12-02 00:54:18,465 | INFO | berka.bronze | [account] wrote `berka_data_pipeline`.`bronze_layer`.`bronze_account`: file=dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/ACCOUNT.csv, delimiter=';', columns=4, rows=4500, corrupt=0
 2026-12-02 00:54:20,061 | INFO | berka.bronze | [client] read dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/CLIENT.csv: delimiter=';', columns=3, rows=5369
 2026-12-02 00:54:24,680 | INFO | berka.bronze | [client] wrote `berka_data_pipeline`.`bronze_layer`.`bronze_client`: file=dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/CLIENT.csv, delimiter=';', columns=3, rows=5369, corrupt=0
 2026-12-02 00:54:26,177 | INFO | berka.bronze | [disp] read dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/DISP.csv: delimiter=';', columns=4, rows=5369
