@@ -1,5 +1,9 @@
 #Bronze_log.md
+
+
+
 ka.bronze | [account] wrote `berka_data_pipeline`.`bronze_layer`.`bronze_account`: file=dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/ACCOUNT.csv, delimiter=';', columns=4, rows=4500, corrupt=0
+
 2026-12-02 00:54:20,061 | INFO | berka.bronze | [client] read dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/CLIENT.csv: delimiter=';', columns=3, rows=5369
 2026-12-02 00:54:24,680 | INFO | berka.bronze | [client] wrote `berka_data_pipeline`.`bronze_layer`.`bronze_client`: file=dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/CLIENT.csv, delimiter=';', columns=3, rows=5369, corrupt=0
 2026-12-02 00:54:26,177 | INFO | berka.bronze | [disp] read dbfs:/Volumes/berka_data_pipeline/bronze_layer/data_source/DISP.csv: delimiter=';', columns=4, rows=5369
